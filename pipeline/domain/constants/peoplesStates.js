@@ -10441,6 +10441,10 @@ const peoplesStates = [
 	{ id: '2026SALV07', state: 'ES' },
 	{ id: '2026SILV61', state: 'ES' },
 	{ id: '2026BORG05', state: 'ES' },
+	{ id: '2026FERR41', state: 'MT' },
+	{ id: '2026BRAN24', state: 'MT' },
+	{ id: '2026SANT94', state: 'MT' },
+	{ id: '2026NOGU04', state: 'MT' },
 ]
 
 export default peoplesStates
